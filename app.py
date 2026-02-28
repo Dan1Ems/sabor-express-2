@@ -1,4 +1,4 @@
-from  restaurante import Restaurante
+from modelos.restaurante import Restaurante
 
 restaurante_praca = Restaurante('Praca', 'Gourmet')
 restaurante_praca.receber_avaliacao('Daniel', 8)
