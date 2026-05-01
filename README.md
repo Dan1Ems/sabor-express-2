@@ -1,10 +1,10 @@
-# 🍽️ Restaurantes POO
+# Restaurantes POO
 
 Aplicação de terminal construída em Python como exemplo didático de **Programação Orientada a Objetos (POO)**. Permite cadastrar restaurantes, registrar avaliações de clientes e listar os estabelecimentos com suas médias de nota e status de atividade.
 
 ---
 
-## ✨ Funcionalidades
+## Funcionalidades
 
 - Cadastrar novos restaurantes
 - Ativar e desativar restaurantes
@@ -15,7 +15,7 @@ Aplicação de terminal construída em Python como exemplo didático de **Progra
 
 ---
 
-## 🗂️ Conceitos de POO aplicados
+## Conceitos de POO aplicados
 
 | Conceito       | Descrição                                                  |
 |----------------|------------------------------------------------------------|
@@ -26,7 +26,7 @@ Aplicação de terminal construída em Python como exemplo didático de **Progra
 
 ---
 
-## 🚀 Como executar
+## Como executar
 
 ### Pré-requisitos
 
@@ -50,7 +50,7 @@ A aplicação roda diretamente no terminal, sem necessidade de servidor ou depen
 
 ---
 
-## 💡 Exemplo de uso
+## Exemplo de uso
 
 ```
 === Menu ===
@@ -75,7 +75,7 @@ Cantina da Vó | Ativo | Média: 5.0
 
 ---
 
-## ⚠️ Observações
+## Observações
 
 - **Sem persistência:** os dados são armazenados apenas em memória. Ao encerrar o programa, todas as informações são perdidas.
 - **Sem autenticação:** aplicação de uso local, sem controle de acesso.
@@ -83,14 +83,14 @@ Cantina da Vó | Ativo | Média: 5.0
 
 ---
 
-## 🛠️ Tecnologias
+## Tecnologias
 
 - Python 3.8+
 - Biblioteca padrão (sem dependências externas)
 
 ---
 
-## 📚 Próximos passos sugeridos
+## Próximos passos sugeridos
 
 - Adicionar **persistência** salvando os dados em um arquivo `.json` ou banco de dados SQLite
 - Transformar em uma **API REST** usando FastAPI ou Flask
